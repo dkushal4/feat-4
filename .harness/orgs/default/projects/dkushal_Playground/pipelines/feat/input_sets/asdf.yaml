@@ -1,0 +1,19 @@
+inputSet:
+  name: asdf
+  identifier: asdf
+  orgIdentifier: default
+  projectIdentifier: dkushal_Playground
+  pipeline:
+    identifier: feat
+    stages:
+      - stage:
+          identifier: dfsa
+          type: Custom
+          spec:
+            execution:
+              steps:
+                - step:
+                    identifier: Wait_1
+                    type: Wait
+                    spec:
+                      duration: 10s
